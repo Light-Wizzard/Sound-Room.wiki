@@ -1,5 +1,7 @@
 # Sound Meter
 
+* Silence: 10 dB
+* Quiet: 20 dB
 * Whisper: 30 dB
 * Normal conversation: 60 dB
 * Lawnmower: 90 dB
