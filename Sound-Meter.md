@@ -10,6 +10,8 @@
 
 [YouTube Review of top 5 Sound Meters](https://www.youtube.com/watch?v=jm3wlOMqwMM)
 
+[Best Sound Level Meter Reviews](https://venturebeat.com/product-comparisons/best-sound-level-meter-reviews/)
+
 BAFX is around $18 at
 [Amazon BAFX](https://www.amazon.com/BAFX-Products-Pressure-30-130dBA-Warranty/dp/B00ECCZWWI/),
 and can measure from a Whisper to a Jet Engine.
