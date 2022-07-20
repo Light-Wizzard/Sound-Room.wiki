@@ -19,6 +19,9 @@ a Resolution of 0.1 dB is good.
 
 [Best Sound Level Meter Reviews](https://venturebeat.com/product-comparisons/best-sound-level-meter-reviews/)
 
+I suggest getting BAFX first, it is cheap, but you will want two, one inside, one outside, 
+so I suggest the REED.
+
 BAFX is around $18  with an accuracy of 1.5 dB
 [Amazon BAFX](https://www.amazon.com/BAFX-Products-Pressure-30-130dBA-Warranty/dp/B00ECCZWWI/),
 and can measure from a Whisper to a Jet Engine.
