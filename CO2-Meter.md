@@ -1,9 +1,13 @@
 # CO2 Meter
 
 You should have a CO2 Meter in your home, but it leaks air, so you do not have a reason to monitor it,
+because you have no way of adjusting it,
 but in a room designed to be airtight, you need to monitor it, 
-not only for safety, because you can die if the ventilation system is not working well enough,
-and you want the fans operating it to be as quiet as possible,
+this device is a requirement, and not optional like a sound meter,
+safety comes first,
+because you can die if the ventilation system is not working well enough,
+but not only for safety, 
+you want the fans operating it to be as quiet as possible,
 so you want a Sound Meter to measure that sound,
 but at the same time,
 you are cutting back on the quality of air, and CO2 build-up in the room.
