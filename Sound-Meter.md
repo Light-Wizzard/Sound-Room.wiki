@@ -30,6 +30,7 @@ The R8050 is around $130 with an accuracy of 1.4 dB
 
 ![REED](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Meter-Reed.png)
 
-You will want to get a Sound Calibrator like this one by REED for around $176 [Reed Instruments R8090 (SC-05) Sound Level Calibrator for 1/2" Diameter Microphones](https://www.amazon.com/Instruments-R8090-Calibrator-Diameter-Microphones/dp/B008S0OVR2/)
+You will want to get a Sound Calibrator like this one by REED for around $176 [Reed Instruments R8090 (SC-05) Sound Level Calibrator for 1/2" Diameter Microphones](https://www.amazon.com/Instruments-R8090-Calibrator-Diameter-Microphones/dp/B008S0OVR2/),
+it will work with any Sound Meter with a  1/2 inch microphone diameter, which is standard from what I have seen.
 
 ![Calibrator](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Meter-Calibrator-Reed.png)
