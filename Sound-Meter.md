@@ -10,6 +10,11 @@
 * Jet: 120-140 dB
 * 1-Ton TNT Bomb: 210 dB
 
+Things to look for in a Sound Meter are the range, you want at least 30-130, 
+the next is the Frequency response, which should be around 31.5Hz ~ 8KHz, 
+the accuracy of +/- 1.5dB is good, the more expensive ones have 1.4 dB,
+a Resolution of 0.1 dB is good.
+
 [YouTube Review of top 5 Sound Meters](https://www.youtube.com/watch?v=jm3wlOMqwMM)
 
 [Best Sound Level Meter Reviews](https://venturebeat.com/product-comparisons/best-sound-level-meter-reviews/)
