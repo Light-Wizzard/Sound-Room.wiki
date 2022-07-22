@@ -10,3 +10,15 @@ you will get better sound absorption due to mass,
 I will use Neoprene to isolate the outside from the inside, 
 and you can wrap the whole panel for the best results.
 
+The outside can have a denser material added to the outside of it if more sound isolation is required,
+if you wrap both the inside and outside with Neoprene, 
+you want to make a special type of composite material,
+by gluing closed and open cell Neoprene together, you can add more layers of other types of materials,
+I would like to add Kevlar, Graphine, and other layers that will add to the protection of this inside it,
+as well as add sound isolation, but having sound go through dissimilar materials.
+You can add Rockwell or other materials to the outside.
+
+The Foot Level system uses four adjustable feet, the screw is 1", you need a neoprene spacer for isolation,
+and two different types of pads, the bottom pad is to protect what it is sitting on, the one above that,
+is to protect the screw from digging into the pad below it.
+
