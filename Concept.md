@@ -49,3 +49,14 @@ You must monitor Airflow, I would use something like this [Handheld Anemometer](
 
 ![Airflow-Meter](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Airflow-Meter.png)
 
+You have to test your airflow, do not guess at it, your life depends on air, 
+you can use 6-inch ducting inside of 4-inch if you need more airflow without having to increase fan speed,
+and this choice is very important, and not based on cost.
+
+As long as you have good airtight walls, and joins, and can test this will a pressure gauge,
+by closing off all the vents, and using an adapter to fit into one of them,
+then pressurize the room looking for leaks, and seal them,
+the pressure should not be much, just positive pressure,
+so you are blowing out, you can use vacuum as well, 
+again, we do not want to explode, or implode the room,
+so use a gauge.
