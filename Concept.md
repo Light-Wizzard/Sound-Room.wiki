@@ -34,3 +34,16 @@ you will need to make special hoes,
 I would use something like the [Dundas Jafine Insulated Flexible](https://www.amazon.com/Dundas-Jafine-BPC425R6-Insulated-Flexible/dp/B0049H9970/).
 
 ![Dundas Jafine Insulated Flexible](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Insulated-4.png)
+
+We need to make baffles for the 4" ducting,
+I would use something like this Charcoal foam, 
+[AKTRADING CO. CertiPUR-US Certified Charcoal Rubber Foam Sheet Cushion](https://www.amazon.com/AKTRADING-CO-CertiPUR-US-Replacement-Upholstery/dp/B07KZGJYRS),
+cut it into 6" circles, and cut out as large of a hole as possible, 
+we might need to glue it into place inside the tube, at various depths,
+you will want to get a few of them in there, but not to obstruct air flow, 
+so test it, and keep in mind you are breathing this, so the foam and glue, 
+must be breathable after it cures.
+You could wrap them in material, and put a tap backing on them.
+
+You must monitor Air flow.
+
