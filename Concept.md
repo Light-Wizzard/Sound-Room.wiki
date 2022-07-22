@@ -22,3 +22,12 @@ The Foot Level system uses four adjustable feet, the screw is 1", you need a neo
 and two different types of pads, the bottom pad is to protect what it is sitting on, the one above that,
 is to protect the screw from digging into the pad below it.
 
+The outside has to be 100% airtight, you might have to add seals after it is assembled to achieve this,
+I would use strips of Neoprene, you can mount them to angle iron,
+and mount them to the steel frame at the bottom, 
+and you need to have them all locked together,
+so you make a mounting bracket to secure and tighten them.
+
+The inside needs to be airtight also, 
+this puts all the sound isolation into the ventilation system,
+you will need to make special hoes.
