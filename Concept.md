@@ -12,8 +12,8 @@ and you can wrap the whole panel for the best results.
 
 The outside can have a denser material added to the outside of it if more sound isolation is required,
 if you wrap both the inside and outside with Neoprene, 
-you want to make a special type of composite material,
-by gluing closed and open cell Neoprene together, you can add more layers of other types of materials,
+you want to make a particular type of composite material,
+by gluing closed and open cell Neoprene together, you can add more layers of other kinds of materials,
 I would like to add Kevlar, Graphine, and other layers that will add to the protection of this inside it,
 as well as add sound isolation, but having sound go through dissimilar materials.
 You can add Rockwell or other materials to the outside.
@@ -28,10 +28,12 @@ and mount them to the steel frame at the bottom,
 and you need to have them all locked together,
 so you make a mounting bracket to secure and tighten them.
 
+## Airflow
+
 The inside needs to be airtight also, 
 this puts all the sound isolation into the ventilation system,
 you will need to make special hoes,
-I would use something like the [Dundas Jafine Insulated Flexible](https://www.amazon.com/Dundas-Jafine-BPC425R6-Insulated-Flexible/dp/B0049H9970/).
+I would use the [Dundas Jafine Insulated Flexible](https://www.amazon.com/Dundas-Jafine-BPC425R6-Insulated-Flexible/dp/B0049H9970/).
 
 ![Dundas Jafine Insulated Flexible](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Insulated-4.png)
 
@@ -60,3 +62,13 @@ the pressure should not be much, just positive pressure,
 so you are blowing out, you can use vacuum as well, 
 again, we do not want to explode, or implode the room,
 so use a gauge.
+
+## Construction
+
+I will try to document how I build my room,
+if I ever get the money to build it,
+I have decided on the 8'x8'x8' room,
+and will put it in my living room.
+
+I would recommend building an 18-inch box, to test the outside room,
+then a 9-inch box to test the inside, inside the outside box.
