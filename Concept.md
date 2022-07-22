@@ -45,5 +45,7 @@ so test it, and keep in mind you are breathing this, so the foam and glue,
 must be breathable after it cures.
 You could wrap them in material, and put a tap backing on them.
 
-You must monitor Air flow.
+You must monitor Airflow, I would use something like this [Handheld Anemometer](https://www.amazon.com/dp/B07J64TCBQ).
+
+![Airflow-Meter](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Airflow-Meter.png)
 
