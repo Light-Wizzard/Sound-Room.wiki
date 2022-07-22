@@ -30,4 +30,7 @@ so you make a mounting bracket to secure and tighten them.
 
 The inside needs to be airtight also, 
 this puts all the sound isolation into the ventilation system,
-you will need to make special hoes.
+you will need to make special hoes,
+I would use something like the [Dundas Jafine Insulated Flexible](https://www.amazon.com/Dundas-Jafine-BPC425R6-Insulated-Flexible/dp/B0049H9970/).
+
+![Dundas Jafine Insulated Flexible](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Insulated-4.png)
