@@ -4,10 +4,25 @@ This Sound Box is used to test the walls of our Sound Room, before building the 
 thus saving yourself a lot of money and time, 
 but this costs money and takes time.
 
+You need two Sound Meters, one inside the box, one outside the box, 
+and you need a Sound Generator, something that allows you to adjust the frequency and amplitude, 
+as well as the waveform type, this will give you the widest range of testing.
+
+You will notice the Cam-Lock connectors, this may seem overkill for a small box,
+but it is simulating the design of a larger box.
+
 ![Image 1](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0001.png)
+
+Once the door is closed, you can measure the effectiveness of the inside sound box.
 
 ![Image 2](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0002.png)
 
+Next move the inside sound box, inside the outside sound box.
+
 ![Image 3](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0003.png)
+
+After putting the door on, we are ready to set a room inside a room.
+
+Note that your inside Sound Meter most have Data Logging.
 
 ![Image 4](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0004.png)
