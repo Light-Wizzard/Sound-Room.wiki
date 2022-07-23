@@ -33,10 +33,22 @@ and can measure from a Whisper to a Jet Engine.
 
 ![BAFX](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Meter.png)
 
+You will need a Sound Meter that does Data Logging because the inside box and outside box, 
+have no way of communicating their data, 
+I would use the around $57 [BAFX - Decibel Meter/Sound Pressure Level Reader](https://www.amazon.com/gp/product/B00P1D84N6),
+not sure if this does the same thing as a data logger.
+
+![]()
+
 The R8050 is around $130 with an accuracy of 1.4 dB
 [REED Instruments R8050 Dual Range Sound Level Meter](https://www.amazon.com/dp/B007S430NU/)
 
 ![REED](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Meter-Reed.png)
+
+For Data Logging I would use this for around $300
+[REED Instruments R8080 Data Logging Sound Level Meter with Bargraph](https://www.amazon.com/dp/B017KYCJJ8)
+
+![]()
 
 You will want to get a Sound Calibrator like this one by REED for around $176 [Reed Instruments R8090 (SC-05) Sound Level Calibrator for 1/2" Diameter Microphones](https://www.amazon.com/Instruments-R8090-Calibrator-Diameter-Microphones/dp/B008S0OVR2/),
 it will work with any Sound Meter with a  1/2 inch microphone diameter, which is standard from what I have seen.
