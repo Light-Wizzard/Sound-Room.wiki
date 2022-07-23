@@ -44,7 +44,7 @@ to completely block all sound from entering it.
 
 ![Image 6](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0006.png)
 
-Once in place, this will be soundproof, we hope, test it.
+Once in place, this will be soundproof, we hope, to test it.
 
 ![Image 7](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0007.png)
 
@@ -74,3 +74,10 @@ so you want to add all your heavy insulation on the outside.
 The outside box is designed to muffle the sound from outside, 
 and cut down on this amplitude, so you can use an inner room,
 and not have to go crazy with thick walls, and only need a wrapped layer of Neoprene.
+
+## Hacks
+
+I am thinking a data logging sound meter is not the way to go, 
+I think extending the cables to a Sound Meter, 
+to move it outside the box, would be a better solution,
+but it is a hack and will void the warranty on the Sound meter.
