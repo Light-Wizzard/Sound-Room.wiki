@@ -34,6 +34,20 @@ Note that your inside Sound Meter must have Data Logging.
 
 ![Image 4](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0004.png)
 
+The Pressure gauge is required to ensure you have a sealed box,
+but it will act like an antenna for sound, so you must remove it, and seal the hole.
+
+![Image 5](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0005.png)
+
+You will need to make a steam sealer, that has a Neoprene cap, that slides all the way down inside the tube,
+to completely block all sound from entering it.
+
+![Image 6](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0006.png)
+
+Once in place, this will be soundproof, we hope, test it.
+
+![Image 7](https://github.com/Light-Wizzard/Sound-Room/blob/main/images/Sound-Box/sb-0007.png)
+
 The Cam-Locks and Frames, make it easy to assemble and disassemble, 
 as well as to ship, or store.
 
