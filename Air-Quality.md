@@ -1,5 +1,8 @@
 # Air Quality
 
+The most important part of the Sound Room is the Air Quality, if you do not have it, you will not have a good Room to be in,
+so you need to work on Air Quality, this means fans, and filters, and you have to keep the noise from the Air out of the Sound Room.
+
 # CO2 Meter
 
 You should have a CO2 Meter in your home, but it leaks air, so you do not have a reason to monitor it,
